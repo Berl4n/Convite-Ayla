@@ -1,0 +1,32 @@
+:root{--lav:#c69acb;--pink:#e9b4d0;--mint:#a9d8c9;--ink:#806b86;--cream:#fffdfb}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#f9eff9,#f1fbf7);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.shell{max-width:520px;margin:0 auto;min-height:100vh;padding:16px 14px 28px}
+.hero{height:310px;border-radius:28px 28px 0 0;background-image:url('/hero.jpg');background-size:cover;background-position:center 36%;box-shadow:0 8px 24px #9d7fa522}
+.panel{background:#fffdfbf2;border:1px solid #ead7e9;border-radius:0 0 28px 28px;padding:24px 22px 26px;text-align:center;box-shadow:0 12px 30px #9d7fa522}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#9bcbbb}
+h1{font-size:clamp(54px,13vw,76px);line-height:.95;margin:4px 0 0;color:#bd91c5;font-weight:500;font-style:italic}
+h2{font-size:27px;color:#c28fc1;font-weight:500;margin:7px 0 14px}
+.intro{font:14px/1.7 Arial,sans-serif;color:#907c91;margin:12px auto 20px;max-width:350px}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.detail{border-radius:18px;background:#fbedf5;padding:14px 8px;font:13px/1.5 Arial,sans-serif}
+.detail strong{display:block;color:#b47db2;font-size:17px;margin-bottom:3px}
+.location{background:#eff8f4;border-radius:18px;padding:15px 12px;font:13px/1.6 Arial,sans-serif;margin:12px 0 18px}
+.location strong{display:block;color:#78ad9c;font-size:16px;margin-bottom:5px}
+.btn{display:block;text-decoration:none;border:0;border-radius:999px;padding:15px 18px;margin:10px auto;width:100%;font: bold 14px Arial,sans-serif;letter-spacing:.3px;cursor:pointer}
+.primary{background:#dba9cc;color:white;box-shadow:0 5px 12px #dba9cc55}
+.secondary{background:#dff1e9;color:#6d9e8d}
+.small{font:11px/1.5 Arial,sans-serif;color:#a18da2;margin-top:10px}
+.nav{display:flex;gap:10px;margin:14px 0}
+.nav button{flex:1;border:1px solid #e5cfe5;background:#fff9fe;color:#ad83b5;border-radius:999px;padding:12px 8px;font:13px Arial,sans-serif}
+.nav button.active{background:#c69acb;color:white;border-color:#c69acb}
+.page{display:none} .page.active{display:block}
+.gift-title{font-size:31px;color:#bd91c5;font-style:italic;font-weight:500;margin:5px 0 8px}
+.gift-copy{font:14px/1.7 Arial,sans-serif;margin:8px auto 18px;max-width:360px}
+.gift-card{background:#fdf1f7;border-radius:20px;padding:17px;margin:12px 0;font:14px/1.7 Arial,sans-serif}
+.gift-card strong{display:block;color:#b47db2;font-size:17px;margin-bottom:4px}
+.footer{font:11px Arial,sans-serif;color:#b29db3;text-align:center;margin:16px 0 0}
+a.map{color:#8cae9f;text-decoration:underline}
+@media(min-width:520px){.shell{padding-top:26px}.hero{height:360px}}
+.nav button{cursor:pointer}
+.btn:focus-visible,.nav button:focus-visible,a.map:focus-visible{outline:3px solid #806b86;outline-offset:2px}
